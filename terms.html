@@ -129,10 +129,11 @@
 
       <h2>2. Description of Service</h2>
       <p>
-        <strong>Teste Tiktok Shop Studio</strong> is a personal creator analytics and short-form video
-        production management dashboard. It enables an authorized TikTok creator to link their own
-        TikTok account via official TikTok OAuth 2.0 (Login Kit with PKCE) in order to view account
-        statistics and public video performance metrics alongside local video production workflows.
+        <strong>Teste Tiktok Shop Studio</strong> is a personal creator analytics, production, and
+        publishing studio dashboard. It enables an authorized TikTok creator to link one or more
+        owned TikTok accounts via official TikTok OAuth 2.0 (Login Kit with PKCE or QR Code) to view
+        account statistics, inspect public video performance metrics, and send creator-approved MP4
+        videos to TikTok Inbox Drafts or optional Direct Post under explicit creator control.
       </p>
 
       <h2>3. No Affiliation with TikTok</h2>
@@ -150,18 +151,26 @@
           TikTok Developer policies when using data retrieved through the Application.
         </li>
         <li>
-          You must not use the Application to scrape unauthorized data, impersonate others, automate
-          spam or prohibited actions, or redistribute TikTok API data to third parties.
+          You must not use the Application to scrape unauthorized data, impersonate others, publish
+          misleading claims, spam repetitive content, or redistribute TikTok API data to third parties.
+        </li>
+        <li>
+          Every video upload or direct publication must be explicitly initiated and confirmed by the
+          authorized creator, including accurate privacy selection, interaction settings, commercial
+          content disclosure when applicable, and TikTok's Music Usage Confirmation.
         </li>
       </ul>
 
-      <h2>5. OAuth Authorization &amp; Access Revocation</h2>
+      <h2>5. OAuth Authorization, Publishing Consent &amp; Access Revocation</h2>
       <p>
-        The Application requests only read-only permissions (<code>user.info.basic</code>,
-        <code>user.info.stats</code>, and <code>video.list</code>). You may revoke the Application's
-        access at any time through your TikTok account settings (<em>Security and permissions &rarr;
-        Apps and services permissions</em>) or by disconnecting and removing local tokens inside the
-        Application.
+        The Application requests only scoped permissions needed for analytics and creator-initiated
+        publishing (<code>user.info.basic</code>, <code>user.info.profile</code>,
+        <code>user.info.stats</code>, <code>video.list</code>, <code>video.upload</code>, and
+        <code>video.publish</code>). No video is uploaded to TikTok Inbox Drafts or posted directly
+        without explicit action and confirmation from the authorized creator. You may revoke the
+        Application's access at any time through your TikTok account settings (<em>Security and
+        permissions &rarr; Apps and services permissions</em>) or by disconnecting and removing local
+        tokens inside the Application.
       </p>
 
       <h2>6. Intellectual Property</h2>

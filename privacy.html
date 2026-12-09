@@ -130,13 +130,14 @@
       <p>
         This Privacy Policy explains how <strong>Teste Tiktok Shop Studio</strong> ("the Application"),
         operated by Danillo Labussiere Barbosa ("Operator", "we", "us"), collects, uses, stores, and
-        protects information when you authorize your TikTok account via TikTok Login Kit and Display API.
+        protects information when you authorize your TikTok account via TikTok Login Kit, Display API,
+        and Content Posting API.
       </p>
 
-      <h2>1. Data Collected via TikTok APIs</h2>
+      <h2>1. Data Collected &amp; Actions Authorized via TikTok APIs</h2>
       <p>
-        The Application only accesses data that you explicitly authorize through TikTok's OAuth 2.0
-        (PKCE) consent screen under the following read-only scopes:
+        The Application only accesses data or performs publishing actions that you explicitly authorize
+        through TikTok's OAuth 2.0 (PKCE / QR Code) consent screen under the following scopes:
       </p>
       <div class="scope-box">
         <ul>
@@ -144,6 +145,11 @@
             <strong><code>user.info.basic</code>:</strong> Your TikTok <code>open_id</code>, display name,
             and avatar URL. Used solely to identify and display the connected creator profile in the
             studio dashboard.
+          </li>
+          <li>
+            <strong><code>user.info.profile</code>:</strong> Your TikTok handle (<code>@username</code>),
+            profile deep link, bio description, and verification status. Used solely to distinguish
+            connected creator profiles in the multi-profile switcher.
           </li>
           <li>
             <strong><code>user.info.stats</code>:</strong> Account-level statistics including follower
@@ -156,13 +162,25 @@
             publish timestamp, view count, like count, comment count, and share count). Used solely to
             display your personal video performance table and track creative growth over time.
           </li>
+          <li>
+            <strong><code>video.upload</code>:</strong> Allows the Application, only upon your explicit
+            submission or schedule action, to transfer a selected MP4 file directly to your TikTok
+            Inbox / Drafts so you can review and finish publishing inside the official TikTok app.
+          </li>
+          <li>
+            <strong><code>video.publish</code>:</strong> Allows the Application, only upon your explicit
+            per-post submission and confirmation of privacy level, interaction permissions, commercial
+            disclosure, and music usage confirmation, to publish a selected MP4 video directly to your
+            authorized TikTok account.
+          </li>
         </ul>
       </div>
 
       <h2>2. How We Use Information</h2>
       <ul>
-        <li>Authenticate your TikTok session using OAuth 2.0 with PKCE.</li>
+        <li>Authenticate your TikTok session using OAuth 2.0 (PKCE or official QR Code flow).</li>
         <li>Display your account overview and public video performance inside your local studio dashboard.</li>
+        <li>Deliver creator-selected MP4 videos to TikTok Drafts or Direct Post strictly under explicit creator action and consent.</li>
         <li>Compare creative formats and publishing history to help organize your own video workflow.</li>
       </ul>
       <p>
@@ -173,9 +191,10 @@
       <h2>3. Local-Only Storage &amp; Security</h2>
       <p>
         All OAuth tokens (<code>access_token</code>, <code>refresh_token</code>, <code>open_id</code>)
-        and retrieved analytics snapshots are stored exclusively on the creator's local workstation inside
-        a local SQLite database and local environment configuration (<code>.env</code>). Application
-        credentials are protected using OAuth 2.0 with PKCE and standard access controls on the local machine.
+        are encrypted using AES-256-GCM and stored exclusively on the creator's local workstation inside
+        a local SQLite database alongside local analytics snapshots and scheduling metadata. Application
+        credentials remain inside local environment configuration (<code>.env</code>) and are never
+        exposed to browser clients or third-party servers.
       </p>
 
       <h2>4. Data Sharing &amp; Third Parties</h2>

@@ -177,12 +177,13 @@
 
   <main class="wrap">
     <section class="hero">
-      <span class="badge">Personal Creator Analytics &amp; Production Dashboard</span>
+      <span class="badge">Personal Creator Analytics &amp; Publishing Studio</span>
       <h1>Teste Tiktok Shop Studio</h1>
       <p class="lead">
-        A private, local-first creator studio application used by the authorized TikTok creator
-        to organize short-form video production workflows and review account and public video
-        performance metrics inside a single dashboard.
+        A private, local-first creator studio application used by authorized TikTok creators
+        to organize short-form video production, review account and public video performance
+        metrics, and send creator-approved videos to TikTok drafts or direct publishing inside
+        a single dashboard.
       </p>
       <div class="legal-cta">
         <a class="btn" href="terms.html">Read Terms of Service</a>
@@ -192,24 +193,25 @@
 
     <section class="grid" aria-label="Core capabilities">
       <article class="card">
-        <h2>Read-Only Analytics</h2>
+        <h2>Creator Analytics &amp; Insights</h2>
         <p>
-          Connects exclusively to the authorized creator's own TikTok account to display profile
-          statistics and public video engagement metrics without automated posting or third-party tracking.
+          Connects to the authorized creator's TikTok account(s) to display profile details,
+          account statistics, and public video engagement metrics in one local dashboard.
         </p>
       </article>
       <article class="card">
-        <h2>Local-Only Storage</h2>
+        <h2>Consent-Based Video Delivery</h2>
         <p>
-          All retrieved metrics and OAuth tokens are stored strictly in a local SQLite database and
-          local environment configuration on the creator's own workstation.
+          Uploads rendered videos strictly upon explicit creator action—defaulting to TikTok Inbox
+          Drafts (<code>video.upload</code>) for final review in the TikTok app, or optional Direct
+          Post (<code>video.publish</code>) with explicit privacy and content-disclosure choices.
         </p>
       </article>
       <article class="card">
-        <h2>Zero Third-Party Sharing</h2>
+        <h2>Encrypted Local Storage</h2>
         <p>
-          Creator data is never sold, rented, syndicated, or shared with external analytics brokers,
-          advertisers, or unrelated third parties.
+          All retrieved metrics and OAuth tokens are encrypted locally (AES-256-GCM) inside a
+          local SQLite database and never sold, rented, or shared with third parties.
         </p>
       </article>
     </section>
@@ -218,12 +220,18 @@
       <h2>TikTok Integration &amp; Scopes</h2>
       <p>
         <strong>Teste Tiktok Shop Studio</strong> uses official TikTok APIs via <strong>Login Kit</strong>
-        (OAuth 2.0 with PKCE) and the <strong>Display API</strong> strictly for the authorized creator:
+        (OAuth 2.0 with PKCE and QR Code), the <strong>Display API</strong>, and the
+        <strong>Content Posting API</strong> strictly for authorized creator accounts:
       </p>
       <ul class="scope-list">
         <li>
           <code>user.info.basic</code> — Retrieves basic profile details (<code>open_id</code>, display name,
-          and avatar URL) to identify the connected creator account in the dashboard header.
+          and avatar URL) to identify the connected creator account in the dashboard switcher.
+        </li>
+        <li>
+          <code>user.info.profile</code> — Retrieves extended profile handle and deep link
+          (<code>username</code>, <code>profile_deep_link</code>, bio, and verification flag) to
+          label connected profiles clearly.
         </li>
         <li>
           <code>user.info.stats</code> — Retrieves account-level overview statistics (follower count,
@@ -233,6 +241,16 @@
           <code>video.list</code> — Retrieves the authorized creator's own public videos and their
           performance counts (views, likes, comments, shares, duration, title, description, and
           publish timestamp) to evaluate creative hooks and plan future content.
+        </li>
+        <li>
+          <code>video.upload</code> — Uploads creator-selected MP4 videos to the authorized account's
+          TikTok Inbox / Drafts so the creator can review, attach any eligible item inside the TikTok
+          app, and publish manually.
+        </li>
+        <li>
+          <code>video.publish</code> — Optionally posts creator-selected MP4 videos directly upon
+          explicit per-post confirmation of privacy level, interaction toggles, commercial content
+          disclosure, and TikTok's Music Usage Confirmation.
         </li>
       </ul>
     </section>
