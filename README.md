@@ -1,6 +1,6 @@
-# Teste Tiktok Shop Studio — Public Legal & App Pages
+# Tiktok Shop Studio — Public Legal & App Pages
 
-Public static site hosted on GitHub Pages for the **Teste Tiktok Shop Studio** TikTok Developers app (OAuth 2.0 Login Kit + Display API + Content Posting API).
+Public static site hosted on GitHub Pages for the **Tiktok Shop Studio** TikTok Developers app (OAuth 2.0 Login Kit + Display API + Content Posting API).
 
 ## GitHub Pages URLs
 
