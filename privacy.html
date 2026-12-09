@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Teste Tiktok Shop Studio</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --surface: #131a26;
+      --surface-alt: #192232;
+      --border: #253247;
+      --text: #e6edf7;
+      --muted: #9aa9c1;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(19, 26, 38, 0.9);
+    }
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px 0;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--text);
+    }
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      font-size: 0.95rem;
+    }
+    main { padding: 36px 0 56px; }
+    article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 30px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.5rem, 3vw, 2rem);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0 0 26px;
+    }
+    h2 {
+      margin: 26px 0 8px;
+      font-size: 1.15rem;
+      color: var(--text);
+    }
+    p, li {
+      color: #cbd5e1;
+      font-size: 0.97rem;
+    }
+    ul { padding-left: 20px; }
+    .scope-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin: 12px 0 18px;
+    }
+    code {
+      background: rgba(148, 163, 184, 0.14);
+      color: #7dd3fc;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0 36px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .footer-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav aria-label="Primary navigation">
+        <a class="brand" href="index.html">Teste Tiktok Shop Studio</a>
+        <div class="nav-links">
+          <a href="index.html">Overview</a>
+          <a href="terms.html">Terms of Service</a>
+          <a href="privacy.html">Privacy Policy</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article>
+      <h1>Privacy Policy</h1>
+      <p class="meta">
+        Application: <strong>Teste Tiktok Shop Studio</strong> &middot; Effective Date: December 9, 2026
+      </p>
+
+      <p>
+        This Privacy Policy explains how <strong>Teste Tiktok Shop Studio</strong> ("the Application"),
+        operated by Danillo Labussiere Barbosa ("Operator", "we", "us"), collects, uses, stores, and
+        protects information when you authorize your TikTok account via TikTok Login Kit and Display API.
+      </p>
+
+      <h2>1. Data Collected via TikTok APIs</h2>
+      <p>
+        The Application only accesses data that you explicitly authorize through TikTok's OAuth 2.0
+        (PKCE) consent screen under the following read-only scopes:
+      </p>
+      <div class="scope-box">
+        <ul>
+          <li>
+            <strong><code>user.info.basic</code>:</strong> Your TikTok <code>open_id</code>, display name,
+            and avatar URL. Used solely to identify and display the connected creator profile in the
+            studio dashboard.
+          </li>
+          <li>
+            <strong><code>user.info.stats</code>:</strong> Account-level statistics including follower
+            count, following count, total likes count, and total video count. Used solely to present
+            an overview of account performance.
+          </li>
+          <li>
+            <strong><code>video.list</code>:</strong> Metadata and public engagement counters for your
+            own public TikTok videos (video ID, title, description, cover image URL, share URL, duration,
+            publish timestamp, view count, like count, comment count, and share count). Used solely to
+            display your personal video performance table and track creative growth over time.
+          </li>
+        </ul>
+      </div>
+
+      <h2>2. How We Use Information</h2>
+      <ul>
+        <li>Authenticate your TikTok session using OAuth 2.0 with PKCE.</li>
+        <li>Display your account overview and public video performance inside your local studio dashboard.</li>
+        <li>Compare creative formats and publishing history to help organize your own video workflow.</li>
+      </ul>
+      <p>
+        We do <strong>not</strong> use your data for advertising, profiling, automated decision-making,
+        or training external models.
+      </p>
+
+      <h2>3. Local-Only Storage &amp; Security</h2>
+      <p>
+        All OAuth tokens (<code>access_token</code>, <code>refresh_token</code>, <code>open_id</code>)
+        and retrieved analytics snapshots are stored exclusively on the creator's local workstation inside
+        a local SQLite database and local environment configuration (<code>.env</code>). Application
+        credentials are protected using OAuth 2.0 with PKCE and standard access controls on the local machine.
+      </p>
+
+      <h2>4. Data Sharing &amp; Third Parties</h2>
+      <p>
+        We do <strong>not</strong> sell, rent, trade, or share your TikTok data with any third parties,
+        data brokers, or advertisers. Data is only transmitted directly between your local studio
+        instance and TikTok's official API endpoints (<code>open.tiktokapis.com</code> /
+        <code>www.tiktok.com</code>).
+      </p>
+
+      <h2>5. Data Retention &amp; Deletion</h2>
+      <p>
+        Data is retained locally only for as long as you choose to keep your TikTok account connected
+        to the Application. You may disconnect your account and delete all stored tokens and analytics
+        data at any time by:
+      </p>
+      <ul>
+        <li>Disconnecting the account or deleting the local database entries inside the Application;</li>
+        <li>
+          Revoking permissions directly in the TikTok app under
+          <em>Settings and privacy &rarr; Security and permissions &rarr; Apps and services permissions</em>; or
+        </li>
+        <li>
+          Sending a deletion request to
+          <a href="mailto:danillonb2@gmail.com">danillonb2@gmail.com</a>.
+        </li>
+      </ul>
+
+      <h2>6. Brazilian LGPD Privacy Rights</h2>
+      <p>
+        In accordance with the Brazilian General Data Protection Law (Lei Geral de Prote&ccedil;&atilde;o
+        de Dados &mdash; LGPD, Law No. 13.709/2018), you have the right to confirm the existence of
+        processing, access your stored data, request correction or deletion, and revoke consent at any
+        time by contacting <a href="mailto:danillonb2@gmail.com">danillonb2@gmail.com</a>.
+      </p>
+
+      <h2>7. Children's Privacy</h2>
+      <p>
+        <strong>Teste Tiktok Shop Studio</strong> is intended for adult content creators (18 years of
+        age or older) and is not directed to children under 13 (or the applicable minimum digital
+        consent age in your jurisdiction). We do not knowingly collect data from minors.
+      </p>
+
+      <h2>8. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Any updates will be published on this page
+        with a revised effective date.
+      </p>
+
+      <h2>9. Contact</h2>
+      <p>
+        For privacy questions or data deletion requests, contact Danillo Labussiere Barbosa at
+        <a href="mailto:danillonb2@gmail.com">danillonb2@gmail.com</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <div>&copy; 2026 Teste Tiktok Shop Studio &middot; Danillo Labussiere Barbosa</div>
+      <div>
+        <a href="index.html">Overview</a> &middot;
+        <a href="terms.html">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

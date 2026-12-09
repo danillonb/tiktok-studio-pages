@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teste Tiktok Shop Studio — Personal Creator Analytics Dashboard</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --surface: #131a26;
+      --surface-alt: #192232;
+      --border: #253247;
+      --text: #e6edf7;
+      --muted: #9aa9c1;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --ok: #34d399;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(19, 26, 38, 0.9);
+    }
+    .wrap {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px 0;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      font-size: 0.95rem;
+    }
+    main { padding: 40px 0 56px; }
+    .hero {
+      background: linear-gradient(145deg, var(--surface), var(--surface-alt));
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      margin-bottom: 28px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      line-height: 1.25;
+    }
+    .lead {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 1.08rem;
+      color: var(--text);
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .scope-list {
+      list-style: none;
+      padding: 0;
+      margin: 12px 0 0;
+      display: grid;
+      gap: 10px;
+    }
+    .scope-list li {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 0.94rem;
+    }
+    code {
+      background: rgba(148, 163, 184, 0.14);
+      color: #7dd3fc;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+    }
+    .legal-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    .btn:hover {
+      border-color: var(--accent);
+      text-decoration: none;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0 36px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .footer-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav aria-label="Primary navigation">
+        <a class="brand" href="index.html">Teste Tiktok Shop Studio</a>
+        <div class="nav-links">
+          <a href="index.html">Overview</a>
+          <a href="terms.html">Terms of Service</a>
+          <a href="privacy.html">Privacy Policy</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <span class="badge">Personal Creator Analytics &amp; Production Dashboard</span>
+      <h1>Teste Tiktok Shop Studio</h1>
+      <p class="lead">
+        A private, local-first creator studio application used by the authorized TikTok creator
+        to organize short-form video production workflows and review account and public video
+        performance metrics inside a single dashboard.
+      </p>
+      <div class="legal-cta">
+        <a class="btn" href="terms.html">Read Terms of Service</a>
+        <a class="btn" href="privacy.html">Read Privacy Policy</a>
+      </div>
+    </section>
+
+    <section class="grid" aria-label="Core capabilities">
+      <article class="card">
+        <h2>Read-Only Analytics</h2>
+        <p>
+          Connects exclusively to the authorized creator's own TikTok account to display profile
+          statistics and public video engagement metrics without automated posting or third-party tracking.
+        </p>
+      </article>
+      <article class="card">
+        <h2>Local-Only Storage</h2>
+        <p>
+          All retrieved metrics and OAuth tokens are stored strictly in a local SQLite database and
+          local environment configuration on the creator's own workstation.
+        </p>
+      </article>
+      <article class="card">
+        <h2>Zero Third-Party Sharing</h2>
+        <p>
+          Creator data is never sold, rented, syndicated, or shared with external analytics brokers,
+          advertisers, or unrelated third parties.
+        </p>
+      </article>
+    </section>
+
+    <section class="card" aria-label="TikTok API Integration">
+      <h2>TikTok Integration &amp; Scopes</h2>
+      <p>
+        <strong>Teste Tiktok Shop Studio</strong> uses official TikTok APIs via <strong>Login Kit</strong>
+        (OAuth 2.0 with PKCE) and the <strong>Display API</strong> strictly for the authorized creator:
+      </p>
+      <ul class="scope-list">
+        <li>
+          <code>user.info.basic</code> — Retrieves basic profile details (<code>open_id</code>, display name,
+          and avatar URL) to identify the connected creator account in the dashboard header.
+        </li>
+        <li>
+          <code>user.info.stats</code> — Retrieves account-level overview statistics (follower count,
+          following count, total likes, and total public video count).
+        </li>
+        <li>
+          <code>video.list</code> — Retrieves the authorized creator's own public videos and their
+          performance counts (views, likes, comments, shares, duration, title, description, and
+          publish timestamp) to evaluate creative hooks and plan future content.
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <div>
+        Operated by Danillo Labussiere Barbosa &middot; Contact:
+        <a href="mailto:danillonb2@gmail.com">danillonb2@gmail.com</a>
+      </div>
+      <div>
+        <a href="terms.html">Terms of Service</a> &middot;
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
